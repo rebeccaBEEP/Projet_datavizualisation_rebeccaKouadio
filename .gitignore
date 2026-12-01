@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+
+# Fichiers DVF bruts (2,6 Go) : à télécharger sur data.gouv.fr
+data/raw/
+
+# Tables lourdes ou non utilisées par l'app
+data/processed/ventes_propres.parquet
+data/processed/commune_annee.parquet
